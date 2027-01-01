@@ -1,9 +1,17 @@
 {
-  "tabs": { "home": "Home", "explore": "Esplora", "docs": "Documenti", "brand": "Polyglot" },
+  "tabs": { "home": "Home", "phrases": "Frasi", "explore": "Esplora", "brand": "Polyglot" },
   "language": { "title": "Lingua" },
+  "speech": {
+    "hint": "Legge ad alta voce",
+    "missingVoice": "Su questo telefono non c'è una voce per la lingua {{language}}. Puoi aggiungerla nelle impostazioni di sintesi vocale."
+  },
   "home": {
     "title": "Saluta il mondo",
     "subtitle": "Un'app, tante lingue. Scegli la tua."
+  },
+  "phrases": {
+    "title": "Frasi",
+    "subtitle": "Tocca una frase per ascoltarla."
   },
   "explore": {
     "title": "Esplora",

@@ -1,8 +1,11 @@
+import { SymbolView } from 'expo-symbols';
+import { useTranslation } from 'react-i18next';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 import Animated, { ZoomIn } from 'react-native-reanimated';
 
 import { GREETINGS, LANGUAGES, type Language } from '@/i18n/languages';
 import { setLanguagePreference } from '@/i18n/preference';
+import { speak } from '@/i18n/speech';
 
 const ALL_LANGUAGES = Object.keys(LANGUAGES) as Language[];
 
@@ -10,8 +13,12 @@ type GreetingBubblesProps = {
   language: Language;
 };
 
-/** The current language's greeting in a large speech bubble, with the others around it. Tap one to switch. */
+/**
+ * The current language's greeting in a large speech bubble, with the others around it.
+ * Each one says its greeting when touched; the small ones also switch the app to their language.
+ */
 export function GreetingBubbles({ language }: GreetingBubblesProps) {
+  const { t } = useTranslation();
   const others = ALL_LANGUAGES.filter((other) => other !== language).slice(0, SLOTS.length);
   const current = GREETINGS[language];
 
@@ -23,7 +30,10 @@ export function GreetingBubbles({ language }: GreetingBubblesProps) {
           accessibilityRole="button"
           accessibilityLabel={LANGUAGES[other]}
           hitSlop={8}
-          onPress={() => setLanguagePreference(other)}
+          onPress={() => {
+            setLanguagePreference(other);
+            speak(GREETINGS[other].text, other);
+          }}
           style={({ pressed }) => [styles.slot, SLOTS[index], pressed && styles.pressed]}>
           <View style={[styles.small, { backgroundColor: GREETINGS[other].color }]}>
             <Text accessibilityLanguage={other} style={styles.smallText}>
@@ -34,16 +44,29 @@ export function GreetingBubbles({ language }: GreetingBubblesProps) {
       ))}
 
       <Animated.View key={language} entering={ZoomIn.duration(250)}>
-        <View style={[styles.tail, { backgroundColor: current.color }]} />
-        <View style={[styles.large, { backgroundColor: current.color }]}>
-          <Text
-            accessibilityLanguage={language}
-            adjustsFontSizeToFit
-            numberOfLines={1}
-            style={styles.largeText}>
-            {current.text}
-          </Text>
-        </View>
+        <Pressable
+          accessibilityRole="button"
+          accessibilityLabel={current.text}
+          accessibilityHint={t('speech.hint')}
+          onPress={() => speak(current.text, language)}
+          style={({ pressed }) => pressed && styles.pressed}>
+          <View style={[styles.tail, { backgroundColor: current.color }]} />
+          <View style={[styles.large, { backgroundColor: current.color }]}>
+            <Text
+              accessibilityLanguage={language}
+              adjustsFontSizeToFit
+              numberOfLines={1}
+              style={styles.largeText}>
+              {current.text}
+            </Text>
+            <SymbolView
+              name={{ ios: 'speaker.wave.2.fill', android: 'volume_up', web: 'volume_up' }}
+              size={18}
+              tintColor="#ffffff"
+              style={styles.speaker}
+            />
+          </View>
+        </Pressable>
       </Animated.View>
     </View>
   );
@@ -52,7 +75,8 @@ export function GreetingBubbles({ language }: GreetingBubblesProps) {
 const SLOTS = [
   { top: 4, left: 8, transform: [{ rotate: '-8deg' }] },
   { top: 16, right: 8, transform: [{ rotate: '7deg' }] },
-  { bottom: 4, right: 28, transform: [{ rotate: '-5deg' }] },
+  { bottom: 4, right: 8, transform: [{ rotate: '-5deg' }] },
+  { bottom: 0, left: 8, transform: [{ rotate: '6deg' }] },
 ] as const;
 
 const styles = StyleSheet.create({
@@ -88,6 +112,11 @@ const styles = StyleSheet.create({
     fontSize: 44,
     lineHeight: 56,
     fontWeight: 700,
+  },
+  speaker: {
+    position: 'absolute',
+    right: 12,
+    bottom: 12,
   },
   tail: {
     position: 'absolute',

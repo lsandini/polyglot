@@ -1,6 +1,6 @@
 import { useSyncExternalStore } from 'react';
 
-import { ThemedText } from './themed-text';
+import { SpeakableText } from './speakable-text';
 
 import type { Language } from '@/i18n/languages';
 
@@ -23,8 +23,8 @@ export function LocalizedDate({ language }: { language: Language }) {
     : ' ';
 
   return (
-    <ThemedText type="small" themeColor="textSecondary">
+    <SpeakableText language={language} type="small" themeColor="textSecondary">
       {date}
-    </ThemedText>
+    </SpeakableText>
   );
 }

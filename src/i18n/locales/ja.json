@@ -1,9 +1,17 @@
 {
-  "tabs": { "home": "ホーム", "explore": "探索", "docs": "ドキュメント", "brand": "Polyglot" },
+  "tabs": { "home": "ホーム", "phrases": "フレーズ", "explore": "探索", "brand": "Polyglot" },
   "language": { "title": "言語" },
+  "speech": {
+    "hint": "音声で読み上げます",
+    "missingVoice": "この端末には{{language}}の音声がありません。音声読み上げの設定から追加できます。"
+  },
   "home": {
     "title": "世界にあいさつしよう",
     "subtitle": "ひとつのアプリで、いろいろな言語を。お好きな言語をどうぞ。"
+  },
+  "phrases": {
+    "title": "フレーズ",
+    "subtitle": "文をタッチすると音声が流れます。"
   },
   "explore": {
     "title": "探索",

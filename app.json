@@ -36,7 +36,7 @@
       [
         "expo-localization",
         {
-          "supportedLocales": ["en", "it", "fr", "ja"]
+          "supportedLocales": ["en", "it", "fr", "ja", "fi"]
         }
       ],
       "expo-sqlite"

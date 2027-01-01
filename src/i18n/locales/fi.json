@@ -1,0 +1,43 @@
+{
+  "tabs": { "home": "Koti", "phrases": "Lauseet", "explore": "Tutustu", "brand": "Polyglot" },
+  "language": { "title": "Kieli" },
+  "speech": {
+    "hint": "Lukee tekstin ääneen",
+    "missingVoice": "Tässä puhelimessa ei ole ääntä kielelle {{language}}. Voit lisätä sen puhesynteesin asetuksissa."
+  },
+  "home": {
+    "title": "Tervehdi maailmaa",
+    "subtitle": "Yksi sovellus, monta kieltä. Valitse omasi."
+  },
+  "phrases": {
+    "title": "Lauseet",
+    "subtitle": "Kosketa lausetta, niin kuulet sen."
+  },
+  "explore": {
+    "title": "Tutustu",
+    "subtitle": "Tämä aloitussovellus sisältää esimerkkikoodia, jonka avulla pääset alkuun.",
+    "documentation": "Expon dokumentaatio",
+    "learnMore": "Lue lisää",
+    "routing": {
+      "title": "Tiedostopohjainen reititys",
+      "screens": "Tässä sovelluksessa on kaksi näkymää: <code>src/app/index.tsx</code> ja <code>src/app/explore.tsx</code>",
+      "layout": "Asettelutiedosto <code>src/app/_layout.tsx</code> määrittää välilehtinavigoinnin."
+    },
+    "platforms": {
+      "title": "Tuki Androidille, iOS:lle ja verkolle",
+      "body": "Voit avata tämän projektin Androidissa, iOS:ssä ja verkossa. Avaa verkkoversio painamalla <bold>w</bold> päätteessä, jossa projekti on käynnissä."
+    },
+    "images": {
+      "title": "Kuvat",
+      "body": "Staattisille kuville voit käyttää päätteitä <code>@2x</code> ja <code>@3x</code>, jolloin eri näyttötiheyksille on omat tiedostonsa."
+    },
+    "theme": {
+      "title": "Vaalean ja tumman tilan komponentit",
+      "body": "Tämä malli tukee vaaleaa ja tummaa tilaa. <code>useColorScheme()</code>-hookilla näet käyttäjän nykyisen väriteeman ja voit mukauttaa käyttöliittymän värit sen mukaan."
+    },
+    "animations": {
+      "title": "Animaatiot",
+      "body": "Tämä malli sisältää esimerkin animoidusta komponentista. Komponentti <code>src/components/ui/collapsible.tsx</code> käyttää tehokasta <code>react-native-reanimated</code>-kirjastoa tämän vihjeen avaamisen animointiin."
+    }
+  }
+}

@@ -5,7 +5,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { GreetingBubbles } from '@/components/greeting-bubbles';
 import { LanguageSwitcher } from '@/components/language-switcher';
 import { LocalizedDate } from '@/components/localized-date';
-import { ThemedText } from '@/components/themed-text';
+import { SpeakableText } from '@/components/speakable-text';
 import { ThemedView } from '@/components/themed-view';
 import { BottomTabInset, Spacing } from '@/constants/theme';
 import { FALLBACK_LANGUAGE, isLanguage } from '@/i18n/languages';
@@ -22,12 +22,15 @@ export default function HomeScreen() {
 
           <View style={styles.intro}>
             <LocalizedDate language={language} />
-            <ThemedText type="subtitle" style={styles.centerText}>
+            <SpeakableText language={language} type="subtitle" style={styles.centerText}>
               {t('home.title')}
-            </ThemedText>
-            <ThemedText themeColor="textSecondary" style={styles.centerText}>
+            </SpeakableText>
+            <SpeakableText
+              language={language}
+              themeColor="textSecondary"
+              style={styles.centerText}>
               {t('home.subtitle')}
-            </ThemedText>
+            </SpeakableText>
           </View>
 
           <LanguageSwitcher language={language} />

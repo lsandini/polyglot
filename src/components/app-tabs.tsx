@@ -22,6 +22,11 @@ export default function AppTabs() {
         />
       </NativeTabs.Trigger>
 
+      <NativeTabs.Trigger name="phrases">
+        <NativeTabs.Trigger.Label>{t('tabs.phrases')}</NativeTabs.Trigger.Label>
+        <NativeTabs.Trigger.Icon sf="text.bubble" md="chat_bubble" />
+      </NativeTabs.Trigger>
+
       <NativeTabs.Trigger name="explore">
         <NativeTabs.Trigger.Label>{t('tabs.explore')}</NativeTabs.Trigger.Label>
         <NativeTabs.Trigger.Icon

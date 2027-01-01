@@ -6,17 +6,19 @@ export const LANGUAGES = {
   it: 'Italiano',
   fr: 'Français',
   ja: '日本語',
+  fi: 'Suomi',
 } as const;
 
 export type Language = keyof typeof LANGUAGES;
+
 /** How each language says hello, and the color that represents it. White text is readable on every color. */
 export const GREETINGS: Record<Language, { text: string; color: string }> = {
   en: { text: 'Hello', color: '#4457D6' },
   it: { text: 'Ciao', color: '#15805A' },
   fr: { text: 'Bonjour', color: '#C2385A' },
   ja: { text: 'こんにちは', color: '#B45309' },
+  fi: { text: 'Hei', color: '#0E7490' },
 };
-
 
 export const FALLBACK_LANGUAGE: Language = 'en';
 

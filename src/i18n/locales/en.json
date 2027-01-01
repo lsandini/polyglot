@@ -1,9 +1,17 @@
 {
-  "tabs": { "home": "Home", "explore": "Explore", "docs": "Docs", "brand": "Polyglot" },
+  "tabs": { "home": "Home", "phrases": "Phrases", "explore": "Explore", "brand": "Polyglot" },
   "language": { "title": "Language" },
+  "speech": {
+    "hint": "Speaks this aloud",
+    "missingVoice": "There is no voice for {{language}} on this phone. You can add one in the text-to-speech settings."
+  },
   "home": {
     "title": "Say hello to the world",
     "subtitle": "One app, many languages. Pick yours."
+  },
+  "phrases": {
+    "title": "Phrases",
+    "subtitle": "Touch a sentence to hear it."
   },
   "explore": {
     "title": "Explore",

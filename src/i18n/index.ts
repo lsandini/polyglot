@@ -8,6 +8,7 @@ import { Platform } from 'react-native';
 
 import { FALLBACK_LANGUAGE, resolveLanguage, type Language } from './languages';
 import en from './locales/en.json';
+import fi from './locales/fi.json';
 import fr from './locales/fr.json';
 import it from './locales/it.json';
 import ja from './locales/ja.json';
@@ -19,6 +20,7 @@ const resources = {
   it: { translation: it },
   fr: { translation: fr },
   ja: { translation: ja },
+  fi: { translation: fi },
 } satisfies Record<Language, { translation: typeof en }>;
 
 i18n.use(initReactI18next).init({
