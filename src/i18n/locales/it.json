@@ -1,0 +1,35 @@
+{
+  "tabs": { "home": "Home", "explore": "Esplora", "docs": "Documenti", "brand": "Polyglot" },
+  "language": { "title": "Lingua" },
+  "home": {
+    "title": "Saluta il mondo",
+    "subtitle": "Un'app, tante lingue. Scegli la tua."
+  },
+  "explore": {
+    "title": "Esplora",
+    "subtitle": "Questa app iniziale include codice di esempio per aiutarti a cominciare.",
+    "documentation": "Documentazione di Expo",
+    "learnMore": "Scopri di più",
+    "routing": {
+      "title": "Routing basato sui file",
+      "screens": "Questa app ha due schermate: <code>src/app/index.tsx</code> e <code>src/app/explore.tsx</code>",
+      "layout": "Il file di layout <code>src/app/_layout.tsx</code> configura la navigazione a schede."
+    },
+    "platforms": {
+      "title": "Supporto per Android, iOS e web",
+      "body": "Puoi aprire questo progetto su Android, iOS e sul web. Per aprire la versione web, premi <bold>w</bold> nel terminale in cui è in esecuzione il progetto."
+    },
+    "images": {
+      "title": "Immagini",
+      "body": "Per le immagini statiche puoi usare i suffissi <code>@2x</code> e <code>@3x</code> per fornire file adatti a diverse densità dello schermo."
+    },
+    "theme": {
+      "title": "Componenti per tema chiaro e scuro",
+      "body": "Questo modello supporta il tema chiaro e quello scuro. L'hook <code>useColorScheme()</code> ti permette di sapere quale tema sta usando l'utente e di adattare di conseguenza i colori dell'interfaccia."
+    },
+    "animations": {
+      "title": "Animazioni",
+      "body": "Questo modello include un esempio di componente animato. Il componente <code>src/components/ui/collapsible.tsx</code> usa la potente libreria <code>react-native-reanimated</code> per animare l'apertura di questo suggerimento."
+    }
+  }
+}

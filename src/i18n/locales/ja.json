@@ -1,0 +1,35 @@
+{
+  "tabs": { "home": "ホーム", "explore": "探索", "docs": "ドキュメント", "brand": "Polyglot" },
+  "language": { "title": "言語" },
+  "home": {
+    "title": "世界にあいさつしよう",
+    "subtitle": "ひとつのアプリで、いろいろな言語を。お好きな言語をどうぞ。"
+  },
+  "explore": {
+    "title": "探索",
+    "subtitle": "このスターターアプリには、開発を始めるためのサンプルコードが含まれています。",
+    "documentation": "Expoのドキュメント",
+    "learnMore": "詳しく見る",
+    "routing": {
+      "title": "ファイルベースのルーティング",
+      "screens": "このアプリには2つの画面があります：<code>src/app/index.tsx</code>と<code>src/app/explore.tsx</code>",
+      "layout": "レイアウトファイル<code>src/app/_layout.tsx</code>でタブナビゲーションを設定しています。"
+    },
+    "platforms": {
+      "title": "Android、iOS、Webに対応",
+      "body": "このプロジェクトはAndroid、iOS、Webで開けます。Web版を開くには、このプロジェクトを実行しているターミナルで<bold>w</bold>を押してください。"
+    },
+    "images": {
+      "title": "画像",
+      "body": "静的な画像では、<code>@2x</code>や<code>@3x</code>の接尾辞を使って、画面密度ごとのファイルを用意できます。"
+    },
+    "theme": {
+      "title": "ライトモードとダークモード対応",
+      "body": "このテンプレートはライトモードとダークモードに対応しています。<code>useColorScheme()</code>フックでユーザーの現在のカラースキームを確認し、それに合わせてUIの色を調整できます。"
+    },
+    "animations": {
+      "title": "アニメーション",
+      "body": "このテンプレートにはアニメーション付きコンポーネントの例が含まれています。<code>src/components/ui/collapsible.tsx</code>は、強力な<code>react-native-reanimated</code>ライブラリを使って、このヒントを開く動きをアニメーション化しています。"
+    }
+  }
+}
